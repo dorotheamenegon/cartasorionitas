@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dom-orione-pwa-v19';
+const CACHE_NAME = 'dom-orione-pwa-v30';
 const APP_BASE = new URL('./', self.registration.scope);
 const INDEX_URL = new URL('index.html', APP_BASE).href;
 const CORE_URLS = [
