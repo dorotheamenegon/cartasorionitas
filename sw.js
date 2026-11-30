@@ -1,10 +1,11 @@
-const CACHE_NAME = 'dom-orione-pwa-v30';
+const CACHE_NAME = 'dom-orione-pwa-v48';
 const APP_BASE = new URL('./', self.registration.scope);
 const INDEX_URL = new URL('index.html', APP_BASE).href;
 const CORE_URLS = [
   INDEX_URL,
   new URL('manifest.webmanifest', APP_BASE).href,
   new URL('offline.html', APP_BASE).href,
+  new URL('fontes/cartas-volume-1.pdf', APP_BASE).href,
   new URL('icons/icon.svg', APP_BASE).href,
   new URL('icons/icon-192.png', APP_BASE).href,
   new URL('icons/icon-512.png', APP_BASE).href,
