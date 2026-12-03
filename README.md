@@ -1,18 +1,40 @@
-# Biblioteca Dom Orione — PWA v48
+# Biblioteca Dom Orione — PWA v80
 
-Acervo com 319 registros. Esta versao revisa a carta 18 do Volume I, "No XXV aniversario do seu sacerdocio", escrita em Tortona em 1 de junho de 1920. O texto foi conferido com o original espanhol, paginas 63-64. A traducao foi aprimorada no relato dos cuidados prestados ao clerigo Viano, nas noticias sobre a igreja de Roma, na compra do terreno junto a igreja e na despedida a Dom Casa. Foram revistas e ampliadas as notas, incluindo a explicacao do eufemismo "relajamiento", a identificacao prudente dos personagens e a informacao de que o manuscrito publicado esta incompleto. A carta ja existia no acervo e foi atualizada no mesmo registro, sem duplicacao.
+Acervo com 319 registros. Esta versão confere as seis peças finais do caderno *Le ultime cinque lettere di San Luigi Orione*, datado de 12 de março de 1940. Os seis registros já existiam na biblioteca; foram revisados, não duplicados.
 
-## Conteudo
-- `index.html`: Biblioteca completa, v48.
-- `manifest.webmanifest`: identidade e configuracao instalavel.
-- `sw.js`: cache versionado como `dom-orione-pwa-v48`.
-- `fontes/cartas-volume-1.pdf`: PDF original em espanhol, incluido para consulta offline.
-- `icons/`: icones para Android, iOS e navegadores.
-- `offline.html`: pagina de contingencia offline.
+## Últimas cartas e último escrito
+- Peça 1 — a Dom Giuseppe Zanocchi: páginas 2–3.
+- Peça 2 — a Dom Carlo Sterpi: páginas 3–4.
+- Peça 3 — a Dom Silvio Parodi: páginas 4–5.
+- Peça 4 — a Dom Enrico Sciaccaluga: página 6.
+- Peça 5 — à condessa Ida Gallarati Scotti: páginas 6–8.
+- Peça 6 — último escrito em cartão-postal às Filhas de Nossa Senhora do Divino Amor: página 8.
+- Página 9: reprodução do registro de óbito da paróquia de Santa Maria degli Angeli, em Sanremo.
+- Página 10: identificação editorial da edição digital de Alessandro Belano.
+
+O caderno original, com 10 páginas, foi incluído em `fontes/ultimas-cartas.pdf` e acrescentado ao cache offline. A edição reúne cinco cartas e um último escrito em cartão-postal; o registro de óbito é documento anexo, não uma carta de Dom Orione.
+
+## Aperfeiçoamentos de tradução
+- «Per avion» / «Avion»: traduzido como envio por via aérea ou carta aérea, não como envio de um avião.
+- «Per non fare una commedia»: adaptado para «evitar uma situação constrangedora», com a expressão italiana explicada em nota.
+- «Ben in gamba»: traduzido pelo sentido idiomático de estar bem recuperado.
+- «Vado veramente meglio»: vertido como «estou realmente melhor».
+- Na carta à condessa, foram naturalizadas imagens como «riempire di sé», preservando o termo italiano em nota.
+- A referência ao registro de óbito identifica a página 9; a hora manuscrita não foi completada por conjectura.
+
+## Conteúdo
+- `index.html`: Biblioteca completa, v80.
+- `manifest.webmanifest`: identidade e configuração instalável.
+- `sw.js`: cache versionado como `dom-orione-pwa-v80`.
+- `fontes/cartas-volume-1.pdf`: PDF original do Volume I.
+- `fontes/cartas-volume-2.pdf`: PDF original do Volume II.
+- `fontes/ultimas-cartas.pdf`: caderno italiano das últimas cartas, 10 páginas.
+- `icons/`: ícones para Android, iOS e navegadores.
+- `offline.html`: página de contingência offline.
 - `.nojekyll`: evita processamento Jekyll no GitHub Pages.
 
-## Publicacao
-O PWA precisa ser servido por HTTPS. Para GitHub Pages, publique o conteudo desta pasta na raiz de um repositorio e habilite Pages em Settings > Pages > Deploy from a branch, selecionando a branch principal e a pasta raiz.
+## Publicação
+O PWA precisa ser servido por HTTPS. Para GitHub Pages, publique o conteúdo desta pasta na raiz de um repositório e habilite Pages em Settings > Pages > Deploy from a branch, selecionando a branch principal e a pasta raiz.
 
-## Offline e atualizacoes
-O conteudo principal e o PDF do Volume I ficam disponiveis offline depois da instalacao e do primeiro carregamento. Links externos e outros documentos que nao estejam neste pacote podem continuar exigindo internet. Ao publicar uma nova versao, o service worker troca o cache antigo pelo novo. Cache atual: `dom-orione-pwa-v48`.
+## Offline e atualizações
+O conteúdo principal e os três PDFs ficam disponíveis offline depois da instalação e do primeiro carregamento. Links externos e documentos que não estejam neste pacote podem continuar exigindo internet. Ao publicar uma nova versão, o service worker troca o cache antigo pelo novo.
