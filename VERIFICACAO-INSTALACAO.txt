@@ -1,0 +1,12 @@
+VERIFICACAO RAPIDA - BIBLIOTECA DOM ORIONE v84
+
+Depois de publicar todo o conteudo em HTTPS, abra no Chrome estes caminhos, acrescentando o caminho publicado:
+
+1. /manifest.webmanifest - deve mostrar JSON com name, short_name, start_url e display.
+2. /sw.js - deve mostrar o codigo do Service Worker, sem 404.
+3. /icons/icon-192.png - deve abrir o icone quadrado.
+4. /icons/icon-512.png - deve abrir o icone quadrado maior.
+
+Se algum caminho der 404, nem todos os arquivos foram publicados ou a pasta esta no nivel errado.
+
+Na pagina principal, toque em Instalar app. Se o Chrome nao liberar a instalacao, a janela da Biblioteca mostra o diagnostico.
