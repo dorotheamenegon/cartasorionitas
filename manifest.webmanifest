@@ -4,7 +4,7 @@
   "short_name": "Dom Orione",
   "description": "Biblioteca interativa das cartas e escritos de São Luís Orione.",
   "lang": "pt-BR",
-  "start_url": "./index.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "display_override": [

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dom-orione-pwa-v80';
+const CACHE_NAME = 'dom-orione-pwa-v82';
 const APP_BASE = new URL('./', self.registration.scope);
 const INDEX_URL = new URL('index.html', APP_BASE).href;
 const CORE_URLS = [
@@ -39,7 +39,12 @@ self.addEventListener('fetch', event => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  if (request.mode === 'navigate') {
+  const appRootPath = new URL(APP_BASE).pathname;
+  const appIndexPath = new URL(INDEX_URL).pathname;
+  const isAppNavigation = request.mode === 'navigate' &&
+    (url.pathname === appRootPath || url.pathname === appIndexPath);
+
+  if (isAppNavigation) {
     event.respondWith(
       fetch(request)
         .then(response => {
@@ -58,6 +63,8 @@ self.addEventListener('fetch', event => {
     return;
   }
 
+  // Other same-origin resources, including PDF files opened in a new tab,
+  // are cached under their own request URL and never overwrite index.html.
   event.respondWith(
     caches.match(request).then(cached => {
       if (cached) return cached;
