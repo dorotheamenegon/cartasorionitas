@@ -1,12 +1,16 @@
-VERIFICACAO RAPIDA - BIBLIOTECA DOM ORIONE v84
+BIBLIOTECA DOM ORIONE — V86
 
-Depois de publicar todo o conteudo em HTTPS, abra no Chrome estes caminhos, acrescentando o caminho publicado:
+No repositório GitHub Pages, estes arquivos devem estar na raiz:
+index.html
+manifest.webmanifest
+sw.js
+offline.html
+icon-192.png
+icon-512.png
 
-1. /manifest.webmanifest - deve mostrar JSON com name, short_name, start_url e display.
-2. /sw.js - deve mostrar o codigo do Service Worker, sem 404.
-3. /icons/icon-192.png - deve abrir o icone quadrado.
-4. /icons/icon-512.png - deve abrir o icone quadrado maior.
+O manifesto usa ./icon-192.png e ./icon-512.png.
+O Service Worker usa cache dom-orione-pwa-v86.
+O Service Worker não exige a pasta icons/.
 
-Se algum caminho der 404, nem todos os arquivos foram publicados ou a pasta esta no nivel errado.
-
-Na pagina principal, toque em Instalar app. Se o Chrome nao liberar a instalacao, a janela da Biblioteca mostra o diagnostico.
+Após o commit, confirme que os endereços dos dois PNGs abrem como imagens e que /sw.js mostra dom-orione-pwa-v86.
+Abra a Biblioteca no Chrome Android, aguarde e recarregue a página antes de tentar instalar.
