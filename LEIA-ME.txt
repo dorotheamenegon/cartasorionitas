@@ -1,0 +1,26 @@
+CORRECAO MINIMA DA INSTALACAO - BIBLIOTECA DOM ORIONE
+
+Este pacote contem somente dois arquivos para substituir na raiz do repositorio:
+- manifest.webmanifest
+- sw.js
+
+Os icones ja existentes na raiz do repositorio sao reutilizados:
+- icon-192.png
+- icon-512.png
+
+NAO crie pasta icons. O item chamado "icons" que esta no repositorio e um arquivo, nao uma pasta.
+
+PASSOS:
+1. Abra https://github.com/dorotheamenegon/cartasorionitas
+2. Abra manifest.webmanifest e escolha Edit (lapis).
+3. Substitua todo o conteudo pelo arquivo manifest.webmanifest deste pacote e grave com Commit changes.
+4. Repita para sw.js usando o arquivo sw.js deste pacote.
+5. Aguarde o GitHub Pages publicar.
+6. Teste os enderecos abaixo. Os dois PNG devem abrir como imagens:
+   https://dorotheamenegon.github.io/cartasorionitas/icon-192.png
+   https://dorotheamenegon.github.io/cartasorionitas/icon-512.png
+7. Abra a Biblioteca no Chrome Android e atualize a pagina.
+8. Toque em Instalar app.
+
+O novo Service Worker usa o cache dom-orione-pwa-v85 e nao tenta buscar arquivos dentro de /icons/.
+Nao e necessario reenviar index.html, PDFs ou toda a biblioteca.
