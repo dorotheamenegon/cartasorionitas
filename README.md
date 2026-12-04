@@ -1,28 +1,19 @@
-# Biblioteca Dom Orione — PWA v86
+# Biblioteca Dom Orione — PWA v92
 
-Atualização editorial do relato **«Para que não lhes falte o pão»**, do livro *As Três Feras*, páginas 8–10. O registro existente `bel-pao` foi revisado, sem criar duplicação: seis blocos narrativos e sete notas explicativas.
+## Atualização editorial
 
-## Atualizar o site que já está publicado
+- Ampliado e revisto o capítulo **A construção do santuário** (original: *La construcción del santuario*), de *As três feras*, pp. 25–28.
+- O capítulo inclui a descrição arquitetônica do santuário, a bênção do templo em 1931, o subtítulo **As panelas fora de uso**, a campanha de arrecadação de utensílios de cobre e a conclusão da estátua em 1958–1959.
+- Preservado o registro existente `bel-panelas`, agora com o título original do capítulo; não foi criada duplicação.
+- Mantidos os demais registros, documentos, PDFs e a biografia oficial do Vaticano.
+- Catálogo: 321 registros.
 
-O repositório `dorotheamenegon/cartasorionitas` já contém `manifest.webmanifest` v85 e os ícones PNG na raiz. Para atualizar o conteúdo desta edição, substitua na raiz publicada apenas:
+## Fonte e critério editorial
 
-- `index.html`
-- `sw.js`
+Tradução conferida com o texto espanhol de *As três feras*, pp. 25–28, e completada a partir do PDF original já incluído no pacote. O subtítulo «Las ollas en desuso» foi preservado em português como «As panelas fora de uso». As particularidades lexicais e tipográficas relevantes estão explicadas nas notas.
 
-Não é preciso alterar os PDFs ou a biografia. Mantenha na mesma raiz `manifest.webmanifest`, `offline.html`, `icon-192.png` e `icon-512.png`.
+## Publicação no GitHub Pages
 
-## Publicação completa
+O repositório usa os ícones `icon-192.png` e `icon-512.png` na raiz. Preserve esses arquivos e publique `index.html`, `manifest.webmanifest` e `sw.js` na raiz do repositório. O Service Worker usa o cache `dom-orione-pwa-v92`.
 
-Se preferir reconstruir a publicação inteira, envie todos os arquivos e pastas deste pacote para a raiz do GitHub Pages, sem criar uma pasta extra. Os ícones usados pelo manifesto ficam na raiz (`icon-192.png` e `icon-512.png`), não numa pasta `icons/`.
-
-## Instalação PWA
-
-O site deve estar em HTTPS. Depois de publicar, abra a página no Chrome Android, aguarde a atualização do Service Worker e recarregue. O botão «Instalar app» chama a confirmação nativa quando o Chrome disponibiliza o evento de instalação. Nenhum site pode forçar a instalação quando o navegador ainda não considera o PWA instalável.
-
-## Conteúdo preservado
-
-- 319 registros, sem duplicações.
-- Biografia oficial do Vaticano.
-- Cartas e escritos anteriores.
-- PDFs originais incluídos em `fontes/`.
-- O livro *As Três Feras*, PDF espanhol de 58 páginas.
+A instalação PWA requer HTTPS e depende de o Chrome reconhecer os requisitos de instalação. A publicação dos arquivos não força a abertura da janela nativa se o navegador ainda não liberar o comando de instalação.

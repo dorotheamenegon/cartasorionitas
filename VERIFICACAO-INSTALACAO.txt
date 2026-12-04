@@ -1,16 +1,9 @@
-BIBLIOTECA DOM ORIONE — V86
+Biblioteca Dom Orione v92
 
-No repositório GitHub Pages, estes arquivos devem estar na raiz:
-index.html
-manifest.webmanifest
-sw.js
-offline.html
-icon-192.png
-icon-512.png
+Catálogo: 321 registros (178 cartas, 135 textos de obras, 7 aberturas e 1 relato).
 
-O manifesto usa ./icon-192.png e ./icon-512.png.
-O Service Worker usa cache dom-orione-pwa-v86.
-O Service Worker não exige a pasta icons/.
+Atualização editorial:
+- A construção do santuário: As três feras, pp. 25–28.
+- Mantido o registro existente, agora com o título do capítulo original e o subtítulo As panelas fora de uso.
 
-Após o commit, confirme que os endereços dos dois PNGs abrem como imagens e que /sw.js mostra dom-orione-pwa-v86.
-Abra a Biblioteca no Chrome Android, aguarde e recarregue a página antes de tentar instalar.
+Para atualizar o GitHub Pages, publique index.html, manifest.webmanifest e sw.js na raiz do repositório. Preserve icon-192.png e icon-512.png, que já são referenciados na raiz. O cache do Service Worker é dom-orione-pwa-v92.

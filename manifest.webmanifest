@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Biblioteca Dom Orione",
   "short_name": "Dom Orione",
-  "description": "Biblioteca interativa das cartas e escritos de Sao Luis Orione.",
+  "description": "Biblioteca interativa das cartas e escritos de São Luís Orione.",
   "lang": "pt-BR",
   "start_url": "./index.html",
   "scope": "./",
@@ -11,7 +11,10 @@
   "background_color": "#f2eddf",
   "theme_color": "#203629",
   "prefer_related_applications": false,
-  "categories": ["books", "education"],
+  "categories": [
+    "books",
+    "education"
+  ],
   "icons": [
     {
       "src": "./icon-192.png",

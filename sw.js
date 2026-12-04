@@ -1,11 +1,9 @@
-const CACHE_NAME = 'dom-orione-pwa-v86';
+const CACHE_NAME = 'dom-orione-pwa-v92';
 const APP_BASE = new URL('./', self.registration.scope);
 const INDEX_URL = new URL('index.html', APP_BASE).href;
 const ROOT_URL = APP_BASE.href;
 const MANIFEST_URL = new URL('manifest.webmanifest', APP_BASE).href;
 const OFFLINE_URL = new URL('offline.html', APP_BASE).href;
-
-// Use the PNG icons already present in the repository root.
 const CORE_URLS = [
   INDEX_URL,
   MANIFEST_URL,
@@ -56,18 +54,15 @@ self.addEventListener('fetch', event => {
         if (response && response.ok) {
           const cache = await caches.open(CACHE_NAME);
           await cache.put(INDEX_URL, response.clone());
-          if (url.pathname === rootPath) {
-            await cache.put(ROOT_URL, response.clone());
-          }
+          if (url.pathname === rootPath) await cache.put(ROOT_URL, response.clone());
         }
         return response;
       } catch (_) {
         const cached = await caches.match(INDEX_URL) ||
-          await caches.match(ROOT_URL) ||
-          await caches.match(OFFLINE_URL);
-        return cached || new Response('Biblioteca indisponivel sem conexao.', {
+          await caches.match(ROOT_URL) || await caches.match(OFFLINE_URL);
+        return cached || new Response('Biblioteca indisponível sem conexão.', {
           status: 503,
-          headers: { 'Content-Type': 'text/plain; charset=utf-8' }
+          headers: {'Content-Type':'text/plain; charset=utf-8'}
         });
       }
     })());
@@ -85,9 +80,9 @@ self.addEventListener('fetch', event => {
       }
       return response;
     } catch (_) {
-      return new Response('Recurso indisponivel sem conexao.', {
+      return new Response('Recurso indisponível sem conexão.', {
         status: 503,
-        headers: { 'Content-Type': 'text/plain; charset=utf-8' }
+        headers: {'Content-Type':'text/plain; charset=utf-8'}
       });
     }
   })());
