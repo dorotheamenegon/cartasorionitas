@@ -1,9 +1,24 @@
-Biblioteca Dom Orione v92
+BIBLIOTECA DOM ORIONE — VERSÃO 107 | EDIÇÃO EM PORTUGUÊS BRASILEIRO
 
-Catálogo: 321 registros (178 cartas, 135 textos de obras, 7 aberturas e 1 relato).
+PUBLICAÇÃO
+1. Extraia todo o conteúdo do ZIP.
+2. Envie os arquivos e a pasta fontes para a raiz publicada do GitHub Pages.
+3. Não coloque index.html dentro de uma pasta adicional.
+4. Aguarde a publicação e abra o endereço HTTPS.
 
-Atualização editorial:
-- A construção do santuário: As três feras, pp. 25–28.
-- Mantido o registro existente, agora com o título do capítulo original e o subtítulo As panelas fora de uso.
+INSTALAÇÃO
+- Android: abra o endereço no Chrome, Edge ou navegador compatível e use «Instalar aplicativo» quando a opção estiver disponível.
+- iPhone: abra no Safari, toque em «Compartilhar» e escolha «Adicionar à Tela de Início».
+- A instalação depende do suporte do navegador. Um arquivo HTML aberto localmente não instala um aplicativo PWA.
 
-Para atualizar o GitHub Pages, publique index.html, manifest.webmanifest e sw.js na raiz do repositório. Preserve icon-192.png e icon-512.png, que já são referenciados na raiz. O cache do Service Worker é dom-orione-pwa-v92.
+USO SEM INTERNET
+Abra a Biblioteca ao menos uma vez com conexão. A página principal e os recursos essenciais serão guardados no aparelho. Os PDFs podem ser guardados quando abertos, se houver espaço. Uma falha ao guardar um PDF não deve interromper sua leitura online.
+
+IDIOMA
+A interface, a navegação, os textos editoriais, as traduções, as notas e as instruções estão em português brasileiro. Os arquivos-fonte originais podem conservar o idioma de publicação para conferência documental.
+
+CATÁLOGO
+320 registros: 177 cartas, 134 textos de obras, 7 textos de abertura, 1 relato e 1 último escrito.
+
+FONTES
+Os links locais apontam somente para arquivos presentes neste pacote. Quando o arquivo integral de uma obra não foi fornecido, a referência bibliográfica permanece sem link para evitar erro 404.

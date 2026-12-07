@@ -1,19 +1,31 @@
-# Biblioteca Dom Orione — PWA v92
+BIBLIOTECA DOM ORIONE — VERSÃO 108
+EDIÇÃO EM PORTUGUÊS BRASILEIRO
 
-## Atualização editorial
+Esta versão mantém o acervo da v107 e aplica otimizações para reduzir o tempo de abertura em celulares.
 
-- Ampliado e revisto o capítulo **A construção do santuário** (original: *La construcción del santuario*), de *As três feras*, pp. 25–28.
-- O capítulo inclui a descrição arquitetônica do santuário, a bênção do templo em 1931, o subtítulo **As panelas fora de uso**, a campanha de arrecadação de utensílios de cobre e a conclusão da estátua em 1958–1959.
-- Preservado o registro existente `bel-panelas`, agora com o título original do capítulo; não foi criada duplicação.
-- Mantidos os demais registros, documentos, PDFs e a biografia oficial do Vaticano.
-- Catálogo: 321 registros.
+MELHORIAS
+- A página principal abre primeiro a partir do cache local quando disponível.
+- A pesquisa não prepara os índices de todos os documentos durante a abertura.
+- O realce dos resultados calcula o alinhamento detalhado somente quando necessário.
+- As fontes externas não bloqueiam a primeira apresentação da página.
+- O Service Worker inicia sua verificação assim que o documento é montado.
 
-## Fonte e critério editorial
+CONTEÚDO DO PACOTE
+- index.html: biblioteca interativa.
+- manifest.webmanifest: identificação do aplicativo instalável.
+- sw.js: funcionamento e atualização do armazenamento temporário.
+- offline.html: página de contingência sem conexão.
+- icon-192.png e icon-512.png: ícones do aplicativo.
+- fontes/: documentos originais disponíveis para consulta.
+- NOTAS-DE-DESEMPENHO-V108.md: resumo das otimizações.
 
-Tradução conferida com o texto espanhol de *As três feras*, pp. 25–28, e completada a partir do PDF original já incluído no pacote. O subtítulo «Las ollas en desuso» foi preservado em português como «As panelas fora de uso». As particularidades lexicais e tipográficas relevantes estão explicadas nas notas.
+PUBLICAÇÃO NO GITHUB PAGES
+Envie o conteúdo deste pacote para a raiz publicada do repositório, mantendo a estrutura das pastas. Não coloque os arquivos dentro de uma pasta extra. O site deve ser servido por HTTPS.
 
-## Publicação no GitHub Pages
+Depois da publicação, abra a Biblioteca uma vez com internet e aguarde a atualização do Service Worker. Nas próximas aberturas, a página principal será servida primeiro pelo cache local.
 
-O repositório usa os ícones `icon-192.png` e `icon-512.png` na raiz. Preserve esses arquivos e publique `index.html`, `manifest.webmanifest` e `sw.js` na raiz do repositório. O Service Worker usa o cache `dom-orione-pwa-v92`.
+IDIOMA
+A interface, a navegação, os textos editoriais, as traduções, as notas e as instruções estão em português brasileiro. Os arquivos-fonte originais podem conservar o idioma de publicação para conferência documental.
 
-A instalação PWA requer HTTPS e depende de o Chrome reconhecer os requisitos de instalação. A publicação dos arquivos não força a abertura da janela nativa se o navegador ainda não liberar o comando de instalação.
+CATÁLOGO
+320 registros: 177 cartas, 134 textos de obras, 7 textos de abertura, 1 relato e 1 último escrito.

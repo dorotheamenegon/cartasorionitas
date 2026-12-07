@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Biblioteca Dom Orione",
   "short_name": "Dom Orione",
-  "description": "Biblioteca interativa das cartas e escritos de São Luís Orione.",
+  "description": "Biblioteca em português brasileiro com cartas, escritos, relatos históricos de São Luís Orione e classificação de autores baseada nas assinaturas identificadas.",
   "lang": "pt-BR",
   "start_url": "./index.html",
   "scope": "./",
