@@ -1,4 +1,4 @@
-BIBLIOTECA DOM ORIONE — VERSÃO 107 | EDIÇÃO EM PORTUGUÊS BRASILEIRO
+BIBLIOTECA DOM ORIONE — VERSÃO 116 | EDIÇÃO EM PORTUGUÊS BRASILEIRO
 
 PUBLICAÇÃO
 1. Extraia todo o conteúdo do ZIP.
@@ -7,8 +7,8 @@ PUBLICAÇÃO
 4. Aguarde a publicação e abra o endereço HTTPS.
 
 INSTALAÇÃO
-- Android: abra o endereço no Chrome, Edge ou navegador compatível e use «Instalar aplicativo» quando a opção estiver disponível.
-- iPhone: abra no Safari, toque em «Compartilhar» e escolha «Adicionar à Tela de Início».
+- Android: abra o endereço no Chrome, Edge ou navegador compatível e use “Instalar aplicativo” quando a opção estiver disponível.
+- iPhone: abra no Safari, toque em “Compartilhar” e escolha “Adicionar à Tela de Início”.
 - A instalação depende do suporte do navegador. Um arquivo HTML aberto localmente não instala um aplicativo PWA.
 
 USO SEM INTERNET

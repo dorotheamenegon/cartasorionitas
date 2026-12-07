@@ -1,6 +1,8 @@
-BIBLIOTECA DOM ORIONE — VERSÃO 108 | VERIFICAÇÃO DE DESEMPENHO
+BIBLIOTECA DOM ORIONE — VERSÃO 116 | VERIFICAÇÃO DE DESEMPENHO
 
-MELHORIAS
+A versão 113 é uma atualização editorial e preserva as otimizações de abertura em celulares introduzidas na v108.
+
+MELHORIAS PRESERVADAS
 - A página principal usa cache local antes de tentar a rede.
 - O índice de pesquisa não é criado durante a abertura.
 - A busca calcula o mapa detalhado apenas para trechos encontrados.
@@ -10,8 +12,8 @@ MELHORIAS
 ATUALIZAÇÃO
 1. Publique index.html, sw.js e manifest.webmanifest na raiz do GitHub Pages.
 2. Preserve as pastas fontes e os ícones já existentes.
-3. Abra o endereço publicado uma vez com internet para receber o Service Worker v108.
+3. Abra o endereço publicado uma vez com internet para receber o Service Worker v116.
 4. Feche e abra novamente pelo ícone instalado para testar a abertura pelo cache local.
 
 NOTA
-A primeira abertura depois da publicação ainda precisa receber a nova versão. A melhora principal é percebida nas aberturas seguintes, quando a página v108 já estiver guardada no aparelho.
+A primeira abertura depois da publicação ainda precisa receber a nova versão. A melhora principal é percebida nas aberturas seguintes, quando a página v116 já estiver guardada no aparelho.
