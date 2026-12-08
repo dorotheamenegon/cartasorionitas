@@ -1,4 +1,4 @@
-BIBLIOTECA DOM ORIONE — VERSÃO 119 | EDIÇÃO EM PORTUGUÊS BRASILEIRO
+BIBLIOTECA DOM ORIONE — VERSÃO 123 | EDIÇÃO EM PORTUGUÊS BRASILEIRO
 
 PUBLICAÇÃO
 1. Extraia todo o conteúdo do ZIP.
@@ -24,6 +24,7 @@ FONTES
 Os links locais apontam somente para arquivos presentes neste pacote. Quando o arquivo integral de uma obra não foi fornecido, a referência bibliográfica permanece sem link para evitar erro 404.
 
 AGENDA 2027
-- Use o botão Agenda na navegação inferior ou no cabeçalho da página inicial.
-- A página inicial mostra os períodos em andamento e os cinco próximos eventos conforme a data local do aparelho.
+- Use o botão verde Agenda 2027 no banner do cabeçalho para abrir a programação completa.
+- A Agenda não aparece na navegação inferior nem na barra do leitor; o acesso direto permanece no banner verde.
+- O botão verde Biografia também permanece no banner, ao lado de Fontes.
 - A seção Agenda permite consultar por mês, buscar eventos, locais e responsáveis e abrir o PDF oficial.

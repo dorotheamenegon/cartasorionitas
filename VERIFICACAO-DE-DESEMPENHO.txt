@@ -1,4 +1,4 @@
-BIBLIOTECA DOM ORIONE — VERSÃO 119 | VERIFICAÇÃO DE DESEMPENHO
+BIBLIOTECA DOM ORIONE — VERSÃO 123 | VERIFICAÇÃO DE DESEMPENHO
 
 A versão 119 acrescenta a Agenda Oficial 2027 e preserva as otimizações de abertura em celulares introduzidas na v108.
 
@@ -12,11 +12,11 @@ MELHORIAS PRESERVADAS
 ATUALIZAÇÃO
 1. Publique index.html, sw.js e manifest.webmanifest na raiz do GitHub Pages.
 2. Preserve as pastas fontes e os ícones já existentes.
-3. Abra o endereço publicado uma vez com internet para receber o Service Worker v119.
+3. Abra o endereço publicado uma vez com internet para receber o Service Worker v124.
 4. Feche e abra novamente pelo ícone instalado para testar a abertura pelo cache local.
 
 NOTA
-A primeira abertura depois da publicação ainda precisa receber a nova versão. A melhora principal é percebida nas aberturas seguintes, quando a página v119 já estiver guardada no aparelho.
+A primeira abertura depois da publicação ainda precisa receber a nova versão. A melhora principal é percebida nas aberturas seguintes, quando a página v124 já estiver guardada no aparelho.
 
 AGENDA OFFLINE
 - agenda-2027.js e fontes/agenda-oficial-2027.pdf foram adicionados ao cache essencial.
