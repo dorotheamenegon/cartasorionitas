@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dom-orione-pwa-v116';
+const CACHE_NAME = 'dom-orione-pwa-v119';
 const APP_BASE = new URL('./', self.registration.scope);
 const INDEX_URL = new URL('index.html', APP_BASE).href;
 const ROOT_URL = APP_BASE.href;
@@ -9,7 +9,9 @@ const CORE_URLS = [
   MANIFEST_URL,
   OFFLINE_URL,
   new URL('icon-192.png', APP_BASE).href,
-  new URL('icon-512.png', APP_BASE).href
+  new URL('icon-512.png', APP_BASE).href,
+  new URL('agenda-2027.js', APP_BASE).href,
+  new URL('fontes/agenda-oficial-2027.pdf', APP_BASE).href
 ];
 
 self.addEventListener('install', event => {
